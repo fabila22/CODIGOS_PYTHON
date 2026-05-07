@@ -1,0 +1,5 @@
+a = float(input("BASE MAYOR:"))
+b = float(input("BASE MENOR:"))
+c = float(input("ALTURA:"))
+resultado = ((a+b)*c/2)
+print (resultado)
